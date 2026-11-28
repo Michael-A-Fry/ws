@@ -8,6 +8,8 @@ body of the GitHub release.
 
 ## [Unreleased]
 
+## [0.1.11.13] - 2026-11-29
+
 ### Fixed
 
 - A way back puts the policy back too (C706). An upgrade that added a guard to the policy and then failed its check rolled
